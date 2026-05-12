@@ -3,8 +3,29 @@
   "version": "0.1.0",
   "description": "Shared UI primitives + design tokens for kb2b-web and kb2b-desktop. CSS-only consumers (Cloudflare Pages, no bundler) import tokens.css/theme.css directly. Tailwind v4 + React consumers import components from the package root.",
   "type": "module",
-  "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "author": "KB2B",
+  "homepage": "https://github.com/smtx/kb2b-ui#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smtx/kb2b-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/smtx/kb2b-ui/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "kb2b",
+    "design-system",
+    "tokens",
+    "shadcn",
+    "tailwindcss",
+    "tailwind-v4",
+    "base-ui",
+    "react"
+  ],
   "exports": {
     "./tokens.css": "./tokens.css",
     "./theme.css": "./theme.css",
@@ -27,7 +48,8 @@
     "theme.css",
     "tokens.json",
     "src/",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "peerDependencies": {
     "react": ">=18",
